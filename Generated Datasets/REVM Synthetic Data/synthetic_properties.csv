@@ -1,0 +1,501 @@
+property_id,neighborhood_id,property_type,building_name,address,floor_area_sqm,num_bedrooms,num_bathrooms,floor_level,building_age_years,year_built,has_parking,has_amenities,building_grade
+P0001,N001,office,Capital Point,"6918 Kalayaan Ave, Brgy. Fort Bonifacio, BGC",164.83,0,2,12,4,2021,True,False,A
+P0002,N001,condo,Manila Enclave,"8498 Buendia Ave, Brgy. Ususan, BGC",40.61,1,1,21,38,1987,True,True,
+P0003,N001,office,Elite Enclave,"8729 EDSA, Brgy. Western Bicutan, BGC",475.15,0,2,10,7,2018,True,False,B
+P0004,N001,office,Manila Square,"3923 Mindanao Ave, Brgy. Fort Bonifacio, BGC",226.63,0,2,32,40,1985,True,True,B
+P0005,N001,condo,Metro Park,"8691 Pablo Ocampo St, Brgy. Fort Bonifacio, BGC",58.27,1,1,36,6,2019,True,True,
+P0006,N001,office,Manila Place,"6723 Arnaiz Ave, Brgy. Ususan, BGC",155.27,0,1,13,27,1998,True,False,C
+P0007,N001,office,Elite Square,"2016 Emerald Ave, Brgy. Signal Village, BGC",163.35,0,1,29,7,2018,True,False,C
+P0008,N001,condo,Pacific Gardens,"3147 Kalayaan Ave, Brgy. Signal Village, BGC",48.17,2,2,6,24,2001,True,False,
+P0009,N001,condo,Metro Hub,"4340 EDSA, Brgy. Western Bicutan, BGC",47.45,2,2,4,30,1995,True,True,
+P0010,N001,condo,Capital Heights,"2596 Quezon Ave, Brgy. Pinagsama, BGC",39.3,2,2,38,16,2009,False,False,
+P0011,N001,condo,Two Suites,"3885 Reliance St, Brgy. Pinagsama, BGC",48.87,1,1,12,18,2007,False,True,
+P0012,N001,condo,One Residences,"5099 Katipunan Ave, Brgy. Ususan, BGC",62.27,2,2,21,39,1986,False,False,
+P0013,N001,condo,Crown Residences,"5104 Aurora Blvd, Brgy. Western Bicutan, BGC",34.35,2,2,15,6,2019,False,True,
+P0014,N001,condo,Crown Hub,"7648 Pioneer St, Brgy. Fort Bonifacio, BGC",39.45,3,3,29,37,1988,False,True,
+P0015,N001,office,Two Tower,"8884 Mindanao Ave, Brgy. Signal Village, BGC",283.9,0,2,21,14,2011,True,False,B
+P0016,N001,office,Manila Park,"1836 Sapphire Rd, Brgy. Ususan, BGC",175.44,0,3,9,16,2009,True,False,A
+P0017,N001,condo,Heritage Heights,"5753 Quirino Ave, Brgy. Pinagsama, BGC",25.25,0,1,27,4,2021,True,False,
+P0018,N001,office,One Square,"3569 Ruby St, Brgy. Ususan, BGC",197.93,0,2,28,21,2004,True,False,B
+P0019,N001,condo,Prime Gardens,"4486 EDSA, Brgy. Fort Bonifacio, BGC",35.77,1,1,5,40,1985,True,True,
+P0020,N001,office,Two Point,"517 32nd St, Brgy. Signal Village, BGC",571.23,0,1,7,9,2016,True,False,C
+P0021,N002,office,Grand Enclave,"2297 Reliance St, Brgy. Signal Village, BGC",129.88,0,1,34,40,1985,True,False,B
+P0022,N002,condo,Crown Point,"317 Katipunan Ave, Brgy. Ususan, BGC",72.24,2,2,19,4,2021,False,True,
+P0023,N002,office,Manila Enclave,"1781 Valero St, Brgy. Western Bicutan, BGC",196.68,0,3,10,8,2017,True,False,C
+P0024,N002,condo,Grand Gardens,"7713 Leveriza St, Brgy. Signal Village, BGC",46.42,1,1,20,13,2012,True,True,
+P0025,N002,condo,Grand Tower,"8659 Pioneer St, Brgy. Fort Bonifacio, BGC",74.14,1,1,36,6,2019,False,True,
+P0026,N002,condo,Grand Hub,"9404 Roxas Blvd, Brgy. Fort Bonifacio, BGC",59.4,1,1,9,15,2010,False,True,
+P0027,N002,condo,Prestige Hub,"6999 Emerald Ave, Brgy. Ususan, BGC",53.61,3,3,24,17,2008,False,True,
+P0028,N002,office,Manila Tower,"5941 Aurora Blvd, Brgy. Western Bicutan, BGC",309.13,0,1,24,14,2011,True,False,B
+P0029,N002,condo,Manila Enclave,"5250 EDSA, Brgy. Western Bicutan, BGC",35.37,1,1,30,1,2024,False,False,
+P0030,N002,condo,Prestige Point,"7189 Valero St, Brgy. Signal Village, BGC",47.53,1,1,21,7,2018,True,True,
+P0031,N002,office,Metro Hub,"8916 Leveriza St, Brgy. Pinagsama, BGC",269.53,0,2,34,31,1994,True,False,B
+P0032,N002,office,Prime Suites,"5889 Sapphire Rd, Brgy. Pinagsama, BGC",161.5,0,1,2,18,2007,True,False,B
+P0033,N002,condo,Heritage Point,"6229 Arnaiz Ave, Brgy. Ususan, BGC",59.39,1,1,8,28,1997,False,True,
+P0034,N002,condo,Manila Point,"797 Gil Puyat Ave, Brgy. Signal Village, BGC",78.66,2,2,40,5,2020,False,True,
+P0035,N002,office,Prestige Centre,"2751 Valero St, Brgy. Fort Bonifacio, BGC",217.01,0,2,14,13,2012,True,False,A
+P0036,N002,condo,Heritage Enclave,"3937 Quezon Ave, Brgy. Ususan, BGC",26.1,0,1,31,19,2006,True,False,
+P0037,N002,condo,Prime Residences,"169 Buendia Ave, Brgy. Western Bicutan, BGC",80.79,2,2,6,9,2016,False,True,
+P0038,N002,condo,Skyline Tower,"5940 Boni Ave, Brgy. Ususan, BGC",45.68,3,3,11,10,2015,False,False,
+P0039,N002,office,Grand Point,"5163 32nd St, Brgy. Signal Village, BGC",173.77,0,2,24,12,2013,True,False,B
+P0040,N002,office,Two Suites,"6408 Ruby St, Brgy. Fort Bonifacio, BGC",291.27,0,2,14,8,2017,True,False,B
+P0041,N003,office,Prestige Square,"4072 Sapphire Rd, Brgy. Fort Bonifacio, BGC",206.54,0,2,9,34,1991,True,False,B
+P0042,N003,condo,Crown Place,"785 Arnaiz Ave, Brgy. Western Bicutan, BGC",30.07,3,3,27,14,2011,True,True,
+P0043,N003,condo,Metro Centre,"334 Ruby St, Brgy. Pinagsama, BGC",39.0,3,3,30,7,2018,False,True,
+P0044,N003,office,Grand Hub,"2612 Kalayaan Ave, Brgy. Signal Village, BGC",183.51,0,2,21,11,2014,True,False,B
+P0045,N003,condo,Skyline Enclave,"4175 5th Ave, Brgy. Ususan, BGC",46.15,1,1,14,12,2013,True,False,
+P0046,N003,office,Pacific Place,"3322 McKinley Rd, Brgy. Ususan, BGC",488.52,0,1,8,20,2005,True,False,B
+P0047,N003,condo,Two Suites,"5672 Emerald Ave, Brgy. Western Bicutan, BGC",55.97,0,1,15,21,2004,False,True,
+P0048,N003,condo,Heritage Enclave,"936 Emerald Ave, Brgy. Pinagsama, BGC",84.49,2,2,18,5,2020,False,True,
+P0049,N003,office,Skyline Place,"1239 McKinley Rd, Brgy. Fort Bonifacio, BGC",140.81,0,2,26,9,2016,True,False,B
+P0050,N003,office,Grand Heights,"8080 Aurora Blvd, Brgy. Signal Village, BGC",199.84,0,2,33,40,1985,True,False,B
+P0051,N003,office,Crown Heights,"7511 Pioneer St, Brgy. Pinagsama, BGC",140.03,0,3,16,35,1990,True,False,B
+P0052,N003,condo,Capital Place,"9576 Commonwealth Ave, Brgy. Pinagsama, BGC",61.24,3,3,32,12,2013,False,True,
+P0053,N003,office,Manila Centre,"3826 Pablo Ocampo St, Brgy. Pinagsama, BGC",184.77,0,1,25,33,1992,True,False,B
+P0054,N003,office,One Park,"9692 Arnaiz Ave, Brgy. Ususan, BGC",130.08,0,3,28,28,1997,False,False,A
+P0055,N003,office,Heritage Gardens,"7735 Mindanao Ave, Brgy. Pinagsama, BGC",99.55,0,1,9,3,2022,True,False,B
+P0056,N003,office,One Square,"3875 Arnaiz Ave, Brgy. Pinagsama, BGC",436.01,0,1,13,9,2016,True,False,B
+P0057,N003,office,Manila Gardens,"8382 Kalayaan Ave, Brgy. Western Bicutan, BGC",178.7,0,1,35,5,2020,True,False,A
+P0058,N003,office,Prestige Gardens,"2536 32nd St, Brgy. Fort Bonifacio, BGC",248.77,0,2,26,29,1996,True,True,B
+P0059,N003,condo,Two Suites,"5533 32nd St, Brgy. Fort Bonifacio, BGC",54.21,3,3,22,33,1992,True,True,
+P0060,N003,office,Prestige Tower,"2669 Paseo de Roxas, Brgy. Western Bicutan, BGC",55.44,0,2,35,31,1994,True,False,A
+P0061,N004,condo,Three Hub,"2320 Ruby St, Brgy. Fort Bonifacio, BGC",105.11,3,3,22,13,2012,True,False,
+P0062,N004,condo,Skyline Park,"746 McKinley Rd, Brgy. Fort Bonifacio, BGC",70.22,3,3,39,12,2013,True,True,
+P0063,N004,condo,Three Residences,"7196 Quirino Ave, Brgy. Signal Village, BGC",26.42,1,1,36,23,2002,False,True,
+P0064,N004,office,Elite Square,"2844 McKinley Rd, Brgy. Ususan, BGC",118.14,0,2,34,26,1999,True,False,B
+P0065,N004,office,Prestige Hub,"5737 Commonwealth Ave, Brgy. Pinagsama, BGC",271.36,0,2,9,23,2002,True,False,A
+P0066,N004,office,Prestige Suites,"7973 32nd St, Brgy. Signal Village, BGC",197.75,0,1,30,9,2016,True,False,A
+P0067,N004,condo,Manila Gardens,"8963 Boni Ave, Brgy. Signal Village, BGC",36.83,2,2,39,3,2022,False,False,
+P0068,N004,office,Heritage Centre,"8438 Ruby St, Brgy. Signal Village, BGC",151.38,0,3,14,1,2024,True,False,C
+P0069,N004,office,Elite Gardens,"4220 Pioneer St, Brgy. Fort Bonifacio, BGC",337.53,0,2,35,11,2014,True,False,A
+P0070,N004,condo,The Suites,"291 Mindanao Ave, Brgy. Fort Bonifacio, BGC",53.32,2,2,29,35,1990,True,True,
+P0071,N004,office,Prestige Park,"9316 Ayala Ave, Brgy. Western Bicutan, BGC",283.11,0,1,32,40,1985,False,False,B
+P0072,N004,condo,Prestige Hub,"3605 Ayala Ave, Brgy. Fort Bonifacio, BGC",31.39,2,2,17,9,2016,False,True,
+P0073,N004,condo,Heritage Square,"3249 Reliance St, Brgy. Ususan, BGC",28.79,1,1,40,7,2018,False,True,
+P0074,N004,condo,Elite Point,"7832 Commonwealth Ave, Brgy. Ususan, BGC",41.71,2,2,7,10,2015,True,True,
+P0075,N004,office,One Square,"6587 Pablo Ocampo St, Brgy. Western Bicutan, BGC",310.73,0,1,31,35,1990,True,False,A
+P0076,N004,office,Crown Residences,"7055 Reliance St, Brgy. Pinagsama, BGC",282.61,0,1,22,7,2018,True,False,A
+P0077,N004,condo,Grand Enclave,"3646 Pablo Ocampo St, Brgy. Western Bicutan, BGC",52.83,1,1,10,19,2006,False,True,
+P0078,N004,office,One Place,"9726 Quezon Ave, Brgy. Signal Village, BGC",354.65,0,3,22,7,2018,True,False,B
+P0079,N004,office,Metro Gardens,"8266 Sapphire Rd, Brgy. Signal Village, BGC",186.6,0,2,18,30,1995,True,False,C
+P0080,N004,office,Prime Tower,"8454 Valero St, Brgy. Signal Village, BGC",211.52,0,3,20,7,2018,True,False,B
+P0081,N005,office,Prime Place,"7973 ADB Ave, Brgy. Signal Village, BGC",215.58,0,1,3,18,2007,True,False,A
+P0082,N005,office,One Tower,"3990 Taft Ave, Brgy. Western Bicutan, BGC",141.42,0,1,5,26,1999,True,False,B
+P0083,N005,office,Manila Place,"2800 Shaw Blvd, Brgy. Ususan, BGC",104.9,0,1,27,13,2012,True,False,B
+P0084,N005,condo,Capital Tower,"9675 Emerald Ave, Brgy. Pinagsama, BGC",115.46,2,2,17,7,2018,True,False,
+P0085,N005,office,Prime Suites,"9016 Taft Ave, Brgy. Ususan, BGC",453.84,0,1,20,26,1999,True,False,C
+P0086,N005,condo,Capital Suites,"7350 ADB Ave, Brgy. Fort Bonifacio, BGC",30.98,3,3,26,12,2013,True,True,
+P0087,N005,condo,Two Centre,"2761 Ayala Ave, Brgy. Fort Bonifacio, BGC",45.67,2,2,13,10,2015,True,True,
+P0088,N005,condo,Elite Point,"4968 Taft Ave, Brgy. Signal Village, BGC",41.13,0,1,27,16,2009,True,True,
+P0089,N005,condo,Pacific Suites,"3789 Pioneer St, Brgy. Ususan, BGC",34.19,3,3,35,31,1994,False,True,
+P0090,N005,office,Two Place,"8874 Mindanao Ave, Brgy. Ususan, BGC",152.46,0,1,34,32,1993,True,False,A
+P0091,N005,office,Prime Heights,"5891 Taft Ave, Brgy. Pinagsama, BGC",186.14,0,2,16,15,2010,True,False,B
+P0092,N005,office,The Residences,"5294 McKinley Rd, Brgy. Fort Bonifacio, BGC",188.92,0,3,8,28,1997,True,False,A
+P0093,N005,condo,Metro Suites,"7154 Mindanao Ave, Brgy. Western Bicutan, BGC",55.6,2,2,28,5,2020,True,True,
+P0094,N005,office,Crown Residences,"7373 32nd St, Brgy. Western Bicutan, BGC",230.34,0,3,5,10,2015,True,False,C
+P0095,N005,office,Prime Suites,"8069 Pioneer St, Brgy. Western Bicutan, BGC",172.54,0,2,13,8,2017,True,False,B
+P0096,N005,office,Skyline Gardens,"3393 Boni Ave, Brgy. Ususan, BGC",196.3,0,3,4,7,2018,True,True,A
+P0097,N005,condo,Prime Suites,"9163 Valero St, Brgy. Pinagsama, BGC",69.35,1,1,15,6,2019,True,True,
+P0098,N005,condo,Elite Square,"896 Mindanao Ave, Brgy. Ususan, BGC",50.83,1,1,23,8,2017,False,True,
+P0099,N005,condo,Crown Hub,"5325 Leveriza St, Brgy. Pinagsama, BGC",43.52,2,2,27,38,1987,True,True,
+P0100,N005,office,Crown Suites,"4667 Quirino Ave, Brgy. Fort Bonifacio, BGC",132.43,0,2,26,35,1990,True,False,A
+P0101,N006,office,One Heights,"1724 Taft Ave, Brgy. Salcedo Village, Makati CBD",534.55,0,1,22,32,1993,True,False,A
+P0102,N006,office,Elite Square,"2115 Emerald Ave, Brgy. San Lorenzo, Makati CBD",392.55,0,2,4,10,2015,True,True,C
+P0103,N006,office,Pacific Enclave,"6830 Reliance St, Brgy. Salcedo Village, Makati CBD",120.23,0,1,17,8,2017,True,False,C
+P0104,N006,office,Skyline Point,"6608 32nd St, Brgy. Urdaneta, Makati CBD",289.0,0,1,33,4,2021,False,True,A
+P0105,N006,office,Skyline Heights,"3669 Aurora Blvd, Brgy. Bel-Air, Makati CBD",180.98,0,1,15,12,2013,True,False,C
+P0106,N006,condo,Grand Park,"6234 Emerald Ave, Brgy. Bel-Air, Makati CBD",20.43,1,1,11,20,2005,True,True,
+P0107,N006,office,Prestige Park,"9855 Ayala Ave, Brgy. Urdaneta, Makati CBD",93.94,0,3,1,24,2001,True,False,C
+P0108,N006,office,Prime Centre,"1824 Katipunan Ave, Brgy. Legaspi Village, Makati CBD",205.71,0,2,28,20,2005,True,False,B
+P0109,N006,office,Grand Hub,"5088 Sapphire Rd, Brgy. Urdaneta, Makati CBD",308.7,0,1,20,1,2024,True,False,C
+P0110,N006,office,Capital Point,"6081 Gil Puyat Ave, Brgy. Bel-Air, Makati CBD",241.92,0,3,25,31,1994,True,False,B
+P0111,N006,office,The Park,"7617 Paseo de Roxas, Brgy. Salcedo Village, Makati CBD",164.69,0,3,3,17,2008,True,False,A
+P0112,N006,condo,Manila Park,"4714 Quezon Ave, Brgy. San Lorenzo, Makati CBD",51.37,2,2,32,18,2007,False,False,
+P0113,N006,condo,Metro Suites,"9114 Paseo de Roxas, Brgy. Urdaneta, Makati CBD",45.94,2,2,26,0,2025,True,True,
+P0114,N006,office,Elite Hub,"831 Ayala Ave, Brgy. Bel-Air, Makati CBD",95.78,0,3,35,5,2020,False,False,B
+P0115,N006,condo,The Tower,"5525 Leveriza St, Brgy. Legaspi Village, Makati CBD",52.03,1,1,39,2,2023,False,False,
+P0116,N006,office,The Place,"7605 Arnaiz Ave, Brgy. Salcedo Village, Makati CBD",314.08,0,2,23,12,2013,True,False,B
+P0117,N006,condo,Prestige Square,"1179 Taft Ave, Brgy. Salcedo Village, Makati CBD",59.11,0,1,9,10,2015,False,False,
+P0118,N006,condo,Pacific Heights,"2542 Ruby St, Brgy. Bel-Air, Makati CBD",34.12,1,1,11,10,2015,False,True,
+P0119,N006,condo,Metro Tower,"8117 Boni Ave, Brgy. Salcedo Village, Makati CBD",61.0,2,2,22,22,2003,True,False,
+P0120,N006,condo,Elite Suites,"7352 ADB Ave, Brgy. Urdaneta, Makati CBD",42.41,1,1,35,9,2016,False,False,
+P0121,N007,office,Grand Gardens,"9525 Katipunan Ave, Brgy. Bel-Air, Makati CBD",218.61,0,3,24,12,2013,True,False,B
+P0122,N007,condo,Heritage Place,"8572 Emerald Ave, Brgy. Salcedo Village, Makati CBD",34.15,2,2,28,4,2021,False,False,
+P0123,N007,office,Prestige Tower,"8759 Quirino Ave, Brgy. Salcedo Village, Makati CBD",184.14,0,1,33,16,2009,True,False,B
+P0124,N007,condo,Capital Hub,"9717 Pablo Ocampo St, Brgy. Salcedo Village, Makati CBD",41.65,1,1,16,30,1995,False,True,
+P0125,N007,condo,Pacific Heights,"6481 Commonwealth Ave, Brgy. Legaspi Village, Makati CBD",45.29,2,2,35,6,2019,True,True,
+P0126,N007,office,Elite Heights,"4119 5th Ave, Brgy. Salcedo Village, Makati CBD",338.88,0,1,21,13,2012,True,False,C
+P0127,N007,office,Prime Heights,"2767 Ayala Ave, Brgy. Bel-Air, Makati CBD",81.67,0,3,16,12,2013,True,False,A
+P0128,N007,condo,Crown Gardens,"2918 Buendia Ave, Brgy. Salcedo Village, Makati CBD",52.04,2,2,21,7,2018,True,False,
+P0129,N007,condo,Crown Point,"5887 Roxas Blvd, Brgy. Bel-Air, Makati CBD",51.66,2,2,2,27,1998,False,True,
+P0130,N007,office,Metro Square,"4548 Arnaiz Ave, Brgy. Bel-Air, Makati CBD",193.34,0,1,25,20,2005,True,False,B
+P0131,N007,condo,Capital Park,"1032 Garnet Rd, Brgy. Urdaneta, Makati CBD",32.23,2,2,30,24,2001,False,True,
+P0132,N007,office,Prime Enclave,"3540 Pablo Ocampo St, Brgy. Legaspi Village, Makati CBD",229.21,0,2,6,10,2015,True,True,B
+P0133,N007,condo,Prestige Gardens,"8847 Commonwealth Ave, Brgy. Urdaneta, Makati CBD",75.82,1,1,39,12,2013,True,True,
+P0134,N007,office,Capital Park,"2164 Ayala Ave, Brgy. Salcedo Village, Makati CBD",294.62,0,2,2,5,2020,True,False,C
+P0135,N007,office,Pacific Square,"3627 Commonwealth Ave, Brgy. Bel-Air, Makati CBD",168.05,0,1,3,1,2024,True,False,A
+P0136,N007,condo,Capital Enclave,"341 Quirino Ave, Brgy. Salcedo Village, Makati CBD",51.23,1,1,28,1,2024,True,True,
+P0137,N007,condo,Capital Point,"1608 Sapphire Rd, Brgy. San Lorenzo, Makati CBD",39.2,1,1,33,34,1991,False,False,
+P0138,N007,condo,The Gardens,"8147 Quirino Ave, Brgy. San Lorenzo, Makati CBD",46.48,1,1,33,5,2020,False,True,
+P0139,N007,office,Heritage Enclave,"6660 Roxas Blvd, Brgy. Urdaneta, Makati CBD",578.96,0,3,15,20,2005,False,True,B
+P0140,N007,condo,Three Place,"9963 Pablo Ocampo St, Brgy. San Lorenzo, Makati CBD",59.7,1,1,35,6,2019,True,True,
+P0141,N008,office,Grand Suites,"6768 5th Ave, Brgy. San Lorenzo, Makati CBD",262.44,0,3,34,18,2007,True,False,C
+P0142,N008,condo,Grand Square,"4393 Garnet Rd, Brgy. Bel-Air, Makati CBD",48.28,2,2,15,26,1999,True,True,
+P0143,N008,condo,Prime Park,"8660 Commonwealth Ave, Brgy. Bel-Air, Makati CBD",100.88,1,1,29,20,2005,True,True,
+P0144,N008,office,Capital Heights,"2968 Leveriza St, Brgy. Salcedo Village, Makati CBD",156.77,0,3,16,25,2000,True,False,B
+P0145,N008,office,Prime Suites,"6462 5th Ave, Brgy. Urdaneta, Makati CBD",157.53,0,2,32,13,2012,True,True,B
+P0146,N008,condo,One Park,"9735 Shaw Blvd, Brgy. Bel-Air, Makati CBD",65.17,1,1,10,13,2012,False,True,
+P0147,N008,condo,Skyline Centre,"5774 Reliance St, Brgy. Bel-Air, Makati CBD",62.61,3,3,32,24,2001,False,False,
+P0148,N008,office,Elite Tower,"4447 Roxas Blvd, Brgy. Bel-Air, Makati CBD",177.29,0,2,5,10,2015,True,False,A
+P0149,N008,condo,Elite Gardens,"8398 Pablo Ocampo St, Brgy. Salcedo Village, Makati CBD",39.99,2,2,14,23,2002,False,False,
+P0150,N008,condo,Crown Hub,"3354 Emerald Ave, Brgy. Salcedo Village, Makati CBD",40.61,1,1,25,8,2017,True,False,
+P0151,N008,office,Pacific Square,"9027 Taft Ave, Brgy. San Lorenzo, Makati CBD",221.46,0,2,34,2,2023,False,False,B
+P0152,N008,condo,Grand Centre,"6807 Arnaiz Ave, Brgy. Salcedo Village, Makati CBD",62.81,2,2,33,12,2013,True,True,
+P0153,N008,condo,Pacific Suites,"6238 Paseo de Roxas, Brgy. Urdaneta, Makati CBD",29.12,2,2,26,13,2012,True,True,
+P0154,N008,condo,Heritage Hub,"7880 Katipunan Ave, Brgy. Legaspi Village, Makati CBD",98.44,2,2,39,5,2020,False,True,
+P0155,N008,office,The Place,"5394 Mindanao Ave, Brgy. Legaspi Village, Makati CBD",295.91,0,2,32,12,2013,True,False,A
+P0156,N008,condo,Elite Gardens,"9830 Katipunan Ave, Brgy. Bel-Air, Makati CBD",46.8,3,3,16,13,2012,False,True,
+P0157,N008,office,Heritage Point,"5930 Commonwealth Ave, Brgy. Salcedo Village, Makati CBD",121.46,0,2,23,16,2009,True,False,A
+P0158,N008,office,The Place,"7286 32nd St, Brgy. Bel-Air, Makati CBD",103.05,0,2,11,18,2007,True,True,C
+P0159,N008,office,Elite Residences,"9492 Ayala Ave, Brgy. Bel-Air, Makati CBD",113.77,0,3,5,9,2016,True,False,A
+P0160,N008,condo,Pacific Heights,"8898 Emerald Ave, Brgy. San Lorenzo, Makati CBD",64.47,1,1,27,3,2022,True,False,
+P0161,N009,condo,Skyline Suites,"1384 McKinley Rd, Brgy. Salcedo Village, Makati CBD",54.53,0,1,8,6,2019,False,True,
+P0162,N009,office,Crown Gardens,"9275 Pablo Ocampo St, Brgy. Legaspi Village, Makati CBD",388.46,0,2,26,36,1989,True,False,B
+P0163,N009,office,Skyline Enclave,"4224 Roxas Blvd, Brgy. Salcedo Village, Makati CBD",135.0,0,1,22,33,1992,True,False,C
+P0164,N009,office,Prime Point,"7344 ADB Ave, Brgy. Bel-Air, Makati CBD",158.2,0,2,27,6,2019,True,False,A
+P0165,N009,condo,Skyline Residences,"7047 Leveriza St, Brgy. Salcedo Village, Makati CBD",68.92,2,2,38,22,2003,True,True,
+P0166,N009,condo,Prestige Point,"3234 Gil Puyat Ave, Brgy. Salcedo Village, Makati CBD",31.45,2,2,16,32,1993,False,True,
+P0167,N009,condo,The Square,"9385 Quezon Ave, Brgy. Bel-Air, Makati CBD",35.87,1,1,40,9,2016,True,True,
+P0168,N009,condo,Capital Enclave,"2844 Paseo de Roxas, Brgy. Bel-Air, Makati CBD",28.17,1,1,35,31,1994,True,True,
+P0169,N009,office,Two Centre,"1409 Mindanao Ave, Brgy. San Lorenzo, Makati CBD",137.18,0,2,13,19,2006,True,False,B
+P0170,N009,condo,Prestige Residences,"244 Quirino Ave, Brgy. Legaspi Village, Makati CBD",59.93,2,2,1,18,2007,True,True,
+P0171,N009,condo,Heritage Centre,"4219 Gil Puyat Ave, Brgy. Bel-Air, Makati CBD",44.78,1,1,29,37,1988,True,False,
+P0172,N009,condo,Manila Park,"2670 Shaw Blvd, Brgy. Bel-Air, Makati CBD",37.31,2,2,22,10,2015,True,False,
+P0173,N009,condo,Three Hub,"7013 5th Ave, Brgy. Legaspi Village, Makati CBD",55.57,2,2,24,12,2013,True,True,
+P0174,N009,condo,Metro Point,"9764 Taft Ave, Brgy. San Lorenzo, Makati CBD",70.69,2,2,3,8,2017,True,False,
+P0175,N009,office,Capital Enclave,"8567 Taft Ave, Brgy. Urdaneta, Makati CBD",187.77,0,2,11,14,2011,True,False,A
+P0176,N009,condo,Pacific Place,"5788 Pablo Ocampo St, Brgy. Legaspi Village, Makati CBD",64.33,1,1,14,20,2005,True,False,
+P0177,N009,office,One Heights,"3078 Katipunan Ave, Brgy. San Lorenzo, Makati CBD",230.63,0,2,8,12,2013,True,False,B
+P0178,N009,condo,Pacific Residences,"2683 Kalayaan Ave, Brgy. Urdaneta, Makati CBD",55.19,1,1,13,35,1990,False,True,
+P0179,N009,office,Two Place,"5036 Boni Ave, Brgy. San Lorenzo, Makati CBD",204.09,0,3,18,32,1993,True,False,B
+P0180,N009,condo,Prime Place,"4562 Quezon Ave, Brgy. Legaspi Village, Makati CBD",48.6,1,1,16,16,2009,False,False,
+P0181,N010,condo,Prestige Gardens,"7991 Arnaiz Ave, Brgy. Bel-Air, Makati CBD",43.11,2,2,33,10,2015,True,True,
+P0182,N010,condo,One Suites,"9191 Ayala Ave, Brgy. Salcedo Village, Makati CBD",62.68,2,2,29,8,2017,True,True,
+P0183,N010,condo,Three Centre,"5288 Arnaiz Ave, Brgy. Salcedo Village, Makati CBD",40.1,1,1,32,28,1997,False,True,
+P0184,N010,office,Crown Square,"3611 Garnet Rd, Brgy. Legaspi Village, Makati CBD",122.88,0,2,18,15,2010,False,False,A
+P0185,N010,condo,Prestige Tower,"2307 Reliance St, Brgy. San Lorenzo, Makati CBD",25.07,0,1,2,8,2017,False,True,
+P0186,N010,office,Prestige Heights,"9191 Shaw Blvd, Brgy. Urdaneta, Makati CBD",458.68,0,2,4,31,1994,True,False,C
+P0187,N010,office,Manila Point,"3047 Quirino Ave, Brgy. Urdaneta, Makati CBD",336.61,0,1,12,17,2008,True,False,B
+P0188,N010,condo,Prime Enclave,"9482 Pablo Ocampo St, Brgy. San Lorenzo, Makati CBD",90.07,2,2,10,40,1985,False,False,
+P0189,N010,office,Skyline Centre,"8483 EDSA, Brgy. Bel-Air, Makati CBD",251.04,0,1,16,19,2006,True,False,B
+P0190,N010,office,Grand Gardens,"8308 Reliance St, Brgy. Urdaneta, Makati CBD",210.68,0,1,13,35,1990,True,False,C
+P0191,N010,office,Elite Enclave,"1624 Quirino Ave, Brgy. Salcedo Village, Makati CBD",130.59,0,2,3,10,2015,True,True,B
+P0192,N010,condo,Heritage Heights,"1802 Pablo Ocampo St, Brgy. Bel-Air, Makati CBD",62.28,2,2,7,15,2010,False,True,
+P0193,N010,office,Capital Hub,"6370 Taft Ave, Brgy. Bel-Air, Makati CBD",335.3,0,2,23,27,1998,True,True,C
+P0194,N010,condo,Three Centre,"9689 Gil Puyat Ave, Brgy. Salcedo Village, Makati CBD",73.1,1,1,5,14,2011,True,True,
+P0195,N010,condo,The Centre,"1868 Kalayaan Ave, Brgy. Salcedo Village, Makati CBD",33.98,3,3,6,35,1990,False,False,
+P0196,N010,office,Metro Heights,"2435 Boni Ave, Brgy. Salcedo Village, Makati CBD",138.42,0,3,18,19,2006,True,True,A
+P0197,N010,office,Prime Place,"6082 Emerald Ave, Brgy. Bel-Air, Makati CBD",303.49,0,2,2,7,2018,True,False,B
+P0198,N010,office,Three Tower,"1051 32nd St, Brgy. San Lorenzo, Makati CBD",551.92,0,1,28,4,2021,True,False,C
+P0199,N010,office,Three Residences,"1287 Boni Ave, Brgy. Legaspi Village, Makati CBD",97.12,0,2,8,40,1985,True,False,A
+P0200,N010,office,Pacific Tower,"9938 EDSA, Brgy. Bel-Air, Makati CBD",156.73,0,2,2,3,2022,True,False,A
+P0201,N011,condo,Metro Square,"2234 McKinley Rd, Brgy. Ugong, Ortigas",66.39,3,3,12,2,2023,True,False,
+P0202,N011,condo,Elite Tower,"6676 Reliance St, Brgy. San Antonio, Ortigas",47.11,1,1,22,40,1985,False,True,
+P0203,N011,condo,Pacific Gardens,"8289 Paseo de Roxas, Brgy. San Antonio, Ortigas",97.63,2,2,35,17,2008,True,False,
+P0204,N011,condo,Three Enclave,"7428 Emerald Ave, Brgy. Kapitolyo, Ortigas",90.87,2,2,6,16,2009,False,True,
+P0205,N011,condo,Skyline Tower,"4483 EDSA, Brgy. Oranbo, Ortigas",68.34,2,2,37,9,2016,False,False,
+P0206,N011,condo,The Enclave,"4254 Reliance St, Brgy. Oranbo, Ortigas",24.11,1,1,32,5,2020,False,False,
+P0207,N011,condo,Heritage Centre,"4088 Arnaiz Ave, Brgy. Oranbo, Ortigas",31.61,2,2,33,30,1995,True,True,
+P0208,N011,condo,Heritage Point,"3835 Aurora Blvd, Brgy. Kapitolyo, Ortigas",45.15,0,1,8,14,2011,True,True,
+P0209,N011,office,Skyline Gardens,"7377 Mindanao Ave, Brgy. San Antonio, Ortigas",495.59,0,2,1,10,2015,False,False,C
+P0210,N011,office,Prestige Hub,"5668 5th Ave, Brgy. Ugong, Ortigas",221.77,0,1,31,27,1998,True,True,B
+P0211,N011,office,Three Place,"7972 Quezon Ave, Brgy. Wack-Wack, Ortigas",431.4,0,2,33,27,1998,True,False,B
+P0212,N011,condo,Skyline Centre,"5606 Paseo de Roxas, Brgy. Ugong, Ortigas",57.17,1,1,40,10,2015,True,True,
+P0213,N011,condo,Prestige Gardens,"8746 Kalayaan Ave, Brgy. Wack-Wack, Ortigas",50.4,1,1,39,3,2022,False,True,
+P0214,N011,condo,Grand Square,"1198 Reliance St, Brgy. Kapitolyo, Ortigas",44.12,1,1,1,19,2006,True,True,
+P0215,N011,condo,One Place,"1198 EDSA, Brgy. Ugong, Ortigas",18.0,2,2,29,4,2021,False,False,
+P0216,N011,office,Heritage Hub,"8686 Aurora Blvd, Brgy. Oranbo, Ortigas",186.03,0,2,9,20,2005,True,True,B
+P0217,N011,condo,Prime Place,"7473 Taft Ave, Brgy. Kapitolyo, Ortigas",29.53,1,1,35,13,2012,False,True,
+P0218,N011,condo,Capital Hub,"8345 Pioneer St, Brgy. Kapitolyo, Ortigas",72.48,2,2,17,14,2011,False,True,
+P0219,N011,condo,Skyline Residences,"690 Gil Puyat Ave, Brgy. Oranbo, Ortigas",42.86,1,1,22,22,2003,False,True,
+P0220,N011,condo,Metro Centre,"6784 Leveriza St, Brgy. Oranbo, Ortigas",43.96,1,1,31,6,2019,True,True,
+P0221,N012,condo,Capital Enclave,"1674 Kalayaan Ave, Brgy. Ugong, Ortigas",22.7,1,1,9,18,2007,True,True,
+P0222,N012,office,Two Tower,"7211 Taft Ave, Brgy. Oranbo, Ortigas",380.02,0,3,18,10,2015,False,False,A
+P0223,N012,office,Metro Residences,"8819 Kalayaan Ave, Brgy. Ugong, Ortigas",219.83,0,2,28,26,1999,True,False,A
+P0224,N012,office,Three Place,"4941 Sapphire Rd, Brgy. Oranbo, Ortigas",236.24,0,2,7,0,2025,False,False,C
+P0225,N012,condo,Capital Tower,"9741 Paseo de Roxas, Brgy. Ugong, Ortigas",50.87,1,1,32,30,1995,True,True,
+P0226,N012,condo,Prestige Heights,"2135 EDSA, Brgy. Ugong, Ortigas",36.93,3,3,34,11,2014,True,True,
+P0227,N012,office,One Centre,"3605 Quirino Ave, Brgy. Wack-Wack, Ortigas",125.16,0,3,33,3,2022,False,False,B
+P0228,N012,condo,Elite Square,"4733 Emerald Ave, Brgy. San Antonio, Ortigas",26.72,0,1,2,12,2013,True,True,
+P0229,N012,condo,Heritage Square,"9166 Shaw Blvd, Brgy. Kapitolyo, Ortigas",33.4,3,3,1,23,2002,True,True,
+P0230,N012,condo,Two Centre,"1298 Reliance St, Brgy. San Antonio, Ortigas",39.94,2,2,20,40,1985,False,True,
+P0231,N012,office,Two Point,"931 Ayala Ave, Brgy. Oranbo, Ortigas",552.78,0,2,20,34,1991,True,False,B
+P0232,N012,office,Prestige Park,"1998 Emerald Ave, Brgy. Oranbo, Ortigas",119.86,0,1,10,9,2016,True,False,A
+P0233,N012,office,Grand Point,"9841 Katipunan Ave, Brgy. Ugong, Ortigas",485.37,0,2,14,12,2013,True,False,A
+P0234,N012,condo,Manila Enclave,"7877 Pablo Ocampo St, Brgy. Ugong, Ortigas",28.13,2,2,15,3,2022,True,True,
+P0235,N012,office,Prestige Residences,"259 32nd St, Brgy. Wack-Wack, Ortigas",123.79,0,2,6,28,1997,True,False,A
+P0236,N012,condo,Pacific Tower,"4626 Commonwealth Ave, Brgy. Kapitolyo, Ortigas",61.12,3,3,28,13,2012,False,True,
+P0237,N012,condo,Prime Heights,"1076 Kalayaan Ave, Brgy. Wack-Wack, Ortigas",27.03,3,3,3,33,1992,False,True,
+P0238,N012,condo,Elite Residences,"7215 Kalayaan Ave, Brgy. Kapitolyo, Ortigas",41.48,2,2,10,29,1996,True,True,
+P0239,N012,condo,Capital Hub,"4270 Ruby St, Brgy. Oranbo, Ortigas",45.07,2,2,16,11,2014,True,False,
+P0240,N012,office,Two Centre,"6360 EDSA, Brgy. Kapitolyo, Ortigas",254.38,0,2,4,4,2021,False,False,B
+P0241,N013,condo,Three Centre,"292 Ayala Ave, Brgy. Ugong, Ortigas",22.59,1,1,9,17,2008,False,True,
+P0242,N013,office,Crown Heights,"9646 Leveriza St, Brgy. Kapitolyo, Ortigas",220.72,0,2,30,25,2000,True,True,A
+P0243,N013,office,Three Gardens,"3903 Valero St, Brgy. San Antonio, Ortigas",273.53,0,1,26,1,2024,True,False,C
+P0244,N013,office,One Centre,"5609 Sapphire Rd, Brgy. Kapitolyo, Ortigas",169.93,0,2,3,18,2007,True,False,B
+P0245,N013,condo,Prime Suites,"7778 Quirino Ave, Brgy. San Antonio, Ortigas",48.61,2,2,39,34,1991,False,True,
+P0246,N013,condo,The Point,"1725 Kalayaan Ave, Brgy. Ugong, Ortigas",32.05,3,3,34,9,2016,False,True,
+P0247,N013,office,Prestige Heights,"464 Buendia Ave, Brgy. Kapitolyo, Ortigas",271.52,0,3,26,9,2016,True,False,B
+P0248,N013,condo,Three Tower,"1052 Garnet Rd, Brgy. Kapitolyo, Ortigas",65.88,3,3,13,6,2019,False,True,
+P0249,N013,office,Two Residences,"5699 Roxas Blvd, Brgy. Ugong, Ortigas",161.8,0,2,3,11,2014,True,True,A
+P0250,N013,condo,The Square,"8082 Quirino Ave, Brgy. Wack-Wack, Ortigas",69.96,1,1,1,4,2021,False,True,
+P0251,N013,condo,Two Square,"514 EDSA, Brgy. Oranbo, Ortigas",55.61,2,2,6,4,2021,False,True,
+P0252,N013,office,Three Tower,"5834 Ayala Ave, Brgy. Kapitolyo, Ortigas",52.23,0,2,22,13,2012,True,False,B
+P0253,N013,office,Manila Heights,"6860 Valero St, Brgy. San Antonio, Ortigas",337.78,0,1,26,7,2018,True,False,B
+P0254,N013,condo,One Gardens,"3959 Valero St, Brgy. Oranbo, Ortigas",25.63,1,1,13,18,2007,False,True,
+P0255,N013,office,Crown Tower,"3355 Kalayaan Ave, Brgy. Oranbo, Ortigas",266.09,0,3,33,16,2009,True,False,B
+P0256,N013,condo,The Place,"3531 Ayala Ave, Brgy. Kapitolyo, Ortigas",35.31,2,2,7,10,2015,True,True,
+P0257,N013,office,Pacific Enclave,"5251 Garnet Rd, Brgy. San Antonio, Ortigas",375.97,0,3,9,27,1998,True,False,B
+P0258,N013,office,Manila Square,"7779 Roxas Blvd, Brgy. Wack-Wack, Ortigas",172.22,0,2,17,2,2023,True,False,B
+P0259,N013,office,Crown Suites,"4406 Valero St, Brgy. Oranbo, Ortigas",246.95,0,2,16,10,2015,True,False,A
+P0260,N013,condo,Pacific Gardens,"5529 EDSA, Brgy. Ugong, Ortigas",73.11,2,2,28,3,2022,True,True,
+P0261,N014,condo,Skyline Hub,"9420 Paseo de Roxas, Brgy. Ugong, Ortigas",44.23,2,2,8,4,2021,True,True,
+P0262,N014,condo,Prime Point,"1103 Ayala Ave, Brgy. Ugong, Ortigas",63.86,1,1,11,22,2003,False,True,
+P0263,N014,condo,Skyline Residences,"824 Quezon Ave, Brgy. Oranbo, Ortigas",45.4,1,1,16,40,1985,True,True,
+P0264,N014,office,Manila Heights,"9756 Valero St, Brgy. Kapitolyo, Ortigas",159.05,0,3,13,20,2005,True,False,B
+P0265,N014,office,Skyline Enclave,"9768 Quezon Ave, Brgy. Oranbo, Ortigas",201.45,0,2,5,18,2007,False,False,A
+P0266,N014,condo,Elite Heights,"1601 5th Ave, Brgy. Oranbo, Ortigas",78.69,2,2,9,15,2010,False,True,
+P0267,N014,office,The Point,"318 Roxas Blvd, Brgy. San Antonio, Ortigas",257.47,0,2,5,27,1998,False,False,B
+P0268,N014,office,Grand Park,"8338 Taft Ave, Brgy. Oranbo, Ortigas",182.72,0,1,18,4,2021,True,False,B
+P0269,N014,condo,The Tower,"6744 Arnaiz Ave, Brgy. Ugong, Ortigas",63.45,1,1,12,3,2022,True,False,
+P0270,N014,office,Grand Enclave,"4838 EDSA, Brgy. Oranbo, Ortigas",235.87,0,1,25,9,2016,True,False,A
+P0271,N014,office,Three Enclave,"6544 Ayala Ave, Brgy. Oranbo, Ortigas",178.02,0,1,8,7,2018,True,False,C
+P0272,N014,condo,The Tower,"5148 Paseo de Roxas, Brgy. Kapitolyo, Ortigas",31.03,1,1,17,18,2007,False,True,
+P0273,N014,office,Prestige Square,"4847 Paseo de Roxas, Brgy. Wack-Wack, Ortigas",161.87,0,2,12,23,2002,True,False,A
+P0274,N014,condo,Pacific Square,"1551 EDSA, Brgy. Wack-Wack, Ortigas",65.07,2,2,8,20,2005,True,True,
+P0275,N014,office,Prime Square,"1680 Ayala Ave, Brgy. San Antonio, Ortigas",734.42,0,1,8,26,1999,True,False,B
+P0276,N014,office,Crown Square,"7267 Paseo de Roxas, Brgy. San Antonio, Ortigas",120.96,0,2,26,2,2023,True,False,C
+P0277,N014,condo,One Gardens,"4286 EDSA, Brgy. Wack-Wack, Ortigas",44.81,3,3,13,22,2003,True,True,
+P0278,N014,condo,Two Park,"7074 32nd St, Brgy. Wack-Wack, Ortigas",31.98,2,2,21,4,2021,True,True,
+P0279,N014,office,Prime Suites,"9665 Paseo de Roxas, Brgy. Ugong, Ortigas",184.34,0,2,23,16,2009,True,False,C
+P0280,N014,office,Skyline Square,"6025 Arnaiz Ave, Brgy. Kapitolyo, Ortigas",270.63,0,2,33,11,2014,True,False,B
+P0281,N015,condo,Prestige Point,"3828 ADB Ave, Brgy. Wack-Wack, Ortigas",50.18,1,1,19,3,2022,False,True,
+P0282,N015,office,Elite Gardens,"6996 Taft Ave, Brgy. Wack-Wack, Ortigas",162.59,0,3,17,11,2014,True,False,A
+P0283,N015,office,Prestige Residences,"7301 32nd St, Brgy. Oranbo, Ortigas",143.25,0,2,21,18,2007,True,False,A
+P0284,N015,office,Three Hub,"3923 Leveriza St, Brgy. San Antonio, Ortigas",136.5,0,1,35,1,2024,True,False,B
+P0285,N015,condo,Pacific Square,"8034 Mindanao Ave, Brgy. San Antonio, Ortigas",33.15,2,2,26,11,2014,True,True,
+P0286,N015,condo,Heritage Enclave,"9792 Ruby St, Brgy. San Antonio, Ortigas",60.03,3,3,32,11,2014,False,False,
+P0287,N015,office,Two Square,"6934 Emerald Ave, Brgy. San Antonio, Ortigas",199.26,0,1,31,38,1987,True,False,B
+P0288,N015,condo,Prestige Heights,"4061 Aurora Blvd, Brgy. Ugong, Ortigas",68.74,1,1,4,3,2022,True,False,
+P0289,N015,condo,Manila Enclave,"1209 Roxas Blvd, Brgy. Ugong, Ortigas",45.69,1,1,15,0,2025,True,True,
+P0290,N015,condo,Pacific Enclave,"568 Katipunan Ave, Brgy. Oranbo, Ortigas",44.02,0,1,2,25,2000,False,True,
+P0291,N015,office,Heritage Hub,"1745 ADB Ave, Brgy. Kapitolyo, Ortigas",137.52,0,2,7,23,2002,True,False,B
+P0292,N015,condo,Metro Tower,"4199 Taft Ave, Brgy. Kapitolyo, Ortigas",47.51,2,2,2,10,2015,True,False,
+P0293,N015,condo,Metro Hub,"8504 5th Ave, Brgy. Wack-Wack, Ortigas",82.41,2,2,28,26,1999,True,False,
+P0294,N015,office,One Tower,"4113 Valero St, Brgy. San Antonio, Ortigas",391.59,0,2,34,40,1985,True,False,C
+P0295,N015,office,Three Centre,"9257 Garnet Rd, Brgy. Oranbo, Ortigas",64.6,0,2,27,30,1995,True,False,B
+P0296,N015,office,Capital Place,"1503 ADB Ave, Brgy. Ugong, Ortigas",279.05,0,1,3,13,2012,True,True,C
+P0297,N015,office,Three Suites,"392 Quezon Ave, Brgy. San Antonio, Ortigas",118.49,0,2,19,38,1987,True,False,A
+P0298,N015,condo,Elite Heights,"936 Taft Ave, Brgy. Ugong, Ortigas",74.08,2,2,37,13,2012,True,True,
+P0299,N015,condo,Capital Hub,"6339 Boni Ave, Brgy. Oranbo, Ortigas",32.33,2,2,24,13,2012,True,True,
+P0300,N015,office,Pacific Enclave,"994 32nd St, Brgy. San Antonio, Ortigas",222.37,0,1,32,29,1996,True,False,C
+P0301,N016,condo,Manila Place,"2914 McKinley Rd, Brgy. Fairview, Quezon City",39.07,2,2,30,9,2016,True,True,
+P0302,N016,condo,Three Tower,"6517 Aurora Blvd, Brgy. Commonwealth, Quezon City",54.37,2,2,12,11,2014,True,True,
+P0303,N016,condo,Pacific Place,"4463 5th Ave, Brgy. Loyola Heights, Quezon City",46.48,2,2,8,14,2011,True,True,
+P0304,N016,condo,Crown Place,"8686 EDSA, Brgy. Loyola Heights, Quezon City",108.72,0,1,14,6,2019,True,True,
+P0305,N016,townhouse,Skyline Heights,"9859 ADB Ave, Brgy. Loyola Heights, Quezon City",173.13,4,2,4,4,2021,True,False,
+P0306,N016,condo,Manila Hub,"3866 Kalayaan Ave, Brgy. Batasan Hills, Quezon City",60.15,1,1,24,4,2021,True,True,
+P0307,N016,condo,Grand Heights,"1572 Emerald Ave, Brgy. Diliman, Quezon City",66.34,2,2,1,11,2014,False,False,
+P0308,N016,condo,Heritage Residences,"5536 Reliance St, Brgy. Fairview, Quezon City",32.13,0,1,16,21,2004,True,True,
+P0309,N016,townhouse,Capital Point,"6504 Paseo de Roxas, Brgy. Fairview, Quezon City",115.56,2,2,3,20,2005,True,True,
+P0310,N016,townhouse,Skyline Tower,"3394 Sapphire Rd, Brgy. Diliman, Quezon City",109.7,4,3,3,4,2021,False,True,
+P0311,N016,townhouse,Grand Gardens,"8394 Aurora Blvd, Brgy. Batasan Hills, Quezon City",92.98,3,2,1,2,2023,True,True,
+P0312,N016,condo,Grand Suites,"929 Taft Ave, Brgy. Commonwealth, Quezon City",49.52,2,2,7,12,2013,True,False,
+P0313,N016,condo,The Place,"1750 Shaw Blvd, Brgy. Batasan Hills, Quezon City",41.29,2,2,7,8,2017,True,True,
+P0314,N016,condo,Heritage Gardens,"1694 Kalayaan Ave, Brgy. Commonwealth, Quezon City",76.09,2,2,29,11,2014,False,False,
+P0315,N016,condo,Two Hub,"9748 Ruby St, Brgy. Diliman, Quezon City",56.31,0,1,32,16,2009,True,True,
+P0316,N016,townhouse,Elite Centre,"4415 Gil Puyat Ave, Brgy. Fairview, Quezon City",81.42,4,3,4,7,2018,True,False,
+P0317,N016,townhouse,Elite Hub,"3020 Paseo de Roxas, Brgy. Loyola Heights, Quezon City",116.64,2,2,1,11,2014,True,False,
+P0318,N016,condo,The Place,"4378 Mindanao Ave, Brgy. Diliman, Quezon City",59.38,2,2,1,40,1985,True,True,
+P0319,N016,townhouse,One Hub,"6759 Commonwealth Ave, Brgy. Batasan Hills, Quezon City",219.72,3,3,4,13,2012,True,False,
+P0320,N016,condo,Heritage Heights,"22 Kalayaan Ave, Brgy. Loyola Heights, Quezon City",52.62,2,2,20,9,2016,False,True,
+P0321,N017,townhouse,Pacific Gardens,"1894 Pablo Ocampo St, Brgy. Fairview, Quezon City",110.01,4,2,3,3,2022,False,True,
+P0322,N017,condo,Grand Tower,"7463 32nd St, Brgy. Diliman, Quezon City",36.16,3,3,9,4,2021,False,True,
+P0323,N017,condo,Prime Hub,"991 Emerald Ave, Brgy. Fairview, Quezon City",63.41,1,1,40,0,2025,True,True,
+P0324,N017,condo,One Suites,"9907 Paseo de Roxas, Brgy. Batasan Hills, Quezon City",46.56,2,2,28,11,2014,True,True,
+P0325,N017,condo,One Centre,"6984 32nd St, Brgy. Loyola Heights, Quezon City",36.82,2,2,31,8,2017,True,False,
+P0326,N017,condo,Two Hub,"9002 EDSA, Brgy. Batasan Hills, Quezon City",53.37,2,2,33,22,2003,True,False,
+P0327,N017,townhouse,Grand Place,"3376 Mindanao Ave, Brgy. Diliman, Quezon City",145.72,3,2,3,15,2010,False,False,
+P0328,N017,condo,Heritage Centre,"1749 Katipunan Ave, Brgy. Batasan Hills, Quezon City",62.84,2,2,13,24,2001,False,False,
+P0329,N017,condo,Elite Gardens,"4731 McKinley Rd, Brgy. Batasan Hills, Quezon City",44.07,0,1,10,13,2012,True,False,
+P0330,N017,condo,Three Heights,"4292 Sapphire Rd, Brgy. Loyola Heights, Quezon City",58.21,1,1,12,40,1985,True,True,
+P0331,N017,condo,Capital Centre,"1258 EDSA, Brgy. Batasan Hills, Quezon City",101.56,1,1,26,3,2022,True,True,
+P0332,N017,condo,Heritage Square,"2053 Valero St, Brgy. Fairview, Quezon City",48.34,2,2,13,6,2019,False,True,
+P0333,N017,townhouse,Pacific Enclave,"9989 Shaw Blvd, Brgy. Batasan Hills, Quezon City",87.89,3,2,4,7,2018,True,False,
+P0334,N017,condo,Prestige Suites,"5216 Paseo de Roxas, Brgy. Diliman, Quezon City",81.92,2,2,29,18,2007,True,True,
+P0335,N017,condo,Three Enclave,"6041 EDSA, Brgy. Fairview, Quezon City",25.95,2,2,16,4,2021,False,False,
+P0336,N017,townhouse,One Suites,"3068 ADB Ave, Brgy. Commonwealth, Quezon City",87.76,4,2,4,5,2020,False,False,
+P0337,N017,townhouse,Metro Park,"5407 EDSA, Brgy. Fairview, Quezon City",105.94,3,3,2,6,2019,True,False,
+P0338,N017,townhouse,Pacific Residences,"2943 Valero St, Brgy. Loyola Heights, Quezon City",134.36,3,3,1,3,2022,False,False,
+P0339,N017,townhouse,Pacific Tower,"6353 McKinley Rd, Brgy. Diliman, Quezon City",122.69,3,2,3,13,2012,True,False,
+P0340,N017,townhouse,Elite Hub,"7015 Taft Ave, Brgy. Commonwealth, Quezon City",115.13,3,3,3,19,2006,False,False,
+P0341,N018,townhouse,Three Gardens,"231 Mindanao Ave, Brgy. Batasan Hills, Quezon City",87.75,3,3,4,13,2012,True,False,
+P0342,N018,condo,Manila Place,"5766 Garnet Rd, Brgy. Loyola Heights, Quezon City",47.01,0,1,6,9,2016,False,True,
+P0343,N018,condo,Metro Place,"2977 Mindanao Ave, Brgy. Batasan Hills, Quezon City",69.81,0,1,18,4,2021,False,True,
+P0344,N018,townhouse,Capital Tower,"9182 Roxas Blvd, Brgy. Commonwealth, Quezon City",66.45,3,3,4,7,2018,True,False,
+P0345,N018,condo,Grand Hub,"3960 Taft Ave, Brgy. Loyola Heights, Quezon City",36.25,1,1,37,38,1987,True,True,
+P0346,N018,townhouse,Capital Centre,"3682 Valero St, Brgy. Commonwealth, Quezon City",69.49,4,2,3,19,2006,False,False,
+P0347,N018,townhouse,Prestige Hub,"6456 Roxas Blvd, Brgy. Commonwealth, Quezon City",117.47,2,3,3,14,2011,True,False,
+P0348,N018,townhouse,Prestige Point,"3220 Quirino Ave, Brgy. Commonwealth, Quezon City",106.78,2,2,2,13,2012,False,False,
+P0349,N018,condo,Manila Hub,"848 Taft Ave, Brgy. Batasan Hills, Quezon City",58.69,2,2,33,12,2013,False,True,
+P0350,N018,condo,Prime Enclave,"4533 Boni Ave, Brgy. Diliman, Quezon City",57.8,3,3,1,18,2007,False,True,
+P0351,N018,townhouse,Crown Residences,"654 Pablo Ocampo St, Brgy. Commonwealth, Quezon City",91.45,4,3,3,11,2014,False,False,
+P0352,N018,townhouse,Prestige Residences,"6768 Quezon Ave, Brgy. Fairview, Quezon City",99.77,3,3,2,20,2005,False,False,
+P0353,N018,condo,Pacific Residences,"9195 Boni Ave, Brgy. Commonwealth, Quezon City",74.58,1,1,12,8,2017,True,False,
+P0354,N018,condo,Grand Park,"7222 Buendia Ave, Brgy. Fairview, Quezon City",71.21,2,2,16,5,2020,False,True,
+P0355,N018,townhouse,Skyline Tower,"869 Mindanao Ave, Brgy. Diliman, Quezon City",144.25,4,3,2,32,1993,True,False,
+P0356,N018,condo,Skyline Suites,"1878 32nd St, Brgy. Commonwealth, Quezon City",55.41,2,2,32,12,2013,False,True,
+P0357,N018,townhouse,Elite Centre,"7915 Emerald Ave, Brgy. Fairview, Quezon City",171.25,2,3,4,7,2018,True,False,
+P0358,N018,townhouse,The Centre,"4729 Katipunan Ave, Brgy. Loyola Heights, Quezon City",165.04,4,2,2,6,2019,True,False,
+P0359,N018,townhouse,Metro Enclave,"1649 Pioneer St, Brgy. Commonwealth, Quezon City",94.43,3,2,4,21,2004,True,False,
+P0360,N018,townhouse,Pacific Point,"5883 Quezon Ave, Brgy. Fairview, Quezon City",72.99,4,2,2,14,2011,True,True,
+P0361,N019,townhouse,Grand Enclave,"2681 Roxas Blvd, Brgy. Diliman, Quezon City",111.91,3,2,1,3,2022,True,False,
+P0362,N019,townhouse,Pacific Centre,"1152 Ayala Ave, Brgy. Fairview, Quezon City",113.74,4,3,3,22,2003,True,False,
+P0363,N019,condo,Three Enclave,"4282 Sapphire Rd, Brgy. Loyola Heights, Quezon City",68.79,2,2,32,5,2020,True,False,
+P0364,N019,townhouse,Crown Point,"343 EDSA, Brgy. Batasan Hills, Quezon City",93.01,4,3,2,7,2018,False,False,
+P0365,N019,condo,Crown Centre,"6696 ADB Ave, Brgy. Loyola Heights, Quezon City",62.75,2,2,4,7,2018,True,False,
+P0366,N019,townhouse,Prime Enclave,"1172 Arnaiz Ave, Brgy. Commonwealth, Quezon City",117.09,4,2,1,27,1998,False,False,
+P0367,N019,townhouse,One Tower,"7769 Gil Puyat Ave, Brgy. Commonwealth, Quezon City",103.11,2,3,1,19,2006,True,False,
+P0368,N019,condo,One Heights,"6299 Emerald Ave, Brgy. Commonwealth, Quezon City",46.07,2,2,36,7,2018,True,True,
+P0369,N019,townhouse,One Place,"6810 Leveriza St, Brgy. Diliman, Quezon City",105.02,4,2,3,9,2016,True,False,
+P0370,N019,townhouse,Heritage Gardens,"1146 Reliance St, Brgy. Loyola Heights, Quezon City",115.24,4,2,1,28,1997,True,True,
+P0371,N019,condo,Elite Tower,"8855 Quezon Ave, Brgy. Diliman, Quezon City",31.74,1,1,21,15,2010,False,True,
+P0372,N019,condo,Capital Heights,"697 Kalayaan Ave, Brgy. Loyola Heights, Quezon City",71.06,1,1,20,10,2015,True,True,
+P0373,N019,condo,Skyline Centre,"8682 Emerald Ave, Brgy. Fairview, Quezon City",37.78,2,2,1,4,2021,True,True,
+P0374,N019,condo,Elite Enclave,"385 Gil Puyat Ave, Brgy. Commonwealth, Quezon City",58.09,1,1,5,16,2009,False,True,
+P0375,N019,townhouse,Two Enclave,"5263 Gil Puyat Ave, Brgy. Commonwealth, Quezon City",91.97,2,2,3,12,2013,False,False,
+P0376,N019,townhouse,Heritage Residences,"2520 Commonwealth Ave, Brgy. Fairview, Quezon City",125.35,3,2,3,12,2013,True,False,
+P0377,N019,townhouse,The Place,"6066 Kalayaan Ave, Brgy. Batasan Hills, Quezon City",111.68,2,3,1,19,2006,False,False,
+P0378,N019,condo,Prestige Centre,"4017 Paseo de Roxas, Brgy. Diliman, Quezon City",51.87,2,2,29,10,2015,True,True,
+P0379,N019,townhouse,One Place,"2326 32nd St, Brgy. Batasan Hills, Quezon City",101.49,2,3,1,22,2003,False,False,
+P0380,N019,townhouse,Crown Point,"7677 Emerald Ave, Brgy. Loyola Heights, Quezon City",140.05,4,3,2,12,2013,False,False,
+P0381,N020,condo,The Square,"1619 Taft Ave, Brgy. Loyola Heights, Quezon City",33.72,1,1,1,24,2001,True,False,
+P0382,N020,townhouse,Elite Enclave,"9526 Reliance St, Brgy. Diliman, Quezon City",111.78,2,3,2,2,2023,True,False,
+P0383,N020,townhouse,Skyline Gardens,"1822 Pioneer St, Brgy. Diliman, Quezon City",116.81,3,3,1,26,1999,False,False,
+P0384,N020,condo,Heritage Residences,"6262 Quezon Ave, Brgy. Fairview, Quezon City",61.43,2,2,23,11,2014,False,False,
+P0385,N020,townhouse,Heritage Park,"2103 Valero St, Brgy. Batasan Hills, Quezon City",110.18,4,3,1,9,2016,True,False,
+P0386,N020,condo,Prime Square,"9462 Paseo de Roxas, Brgy. Diliman, Quezon City",67.97,3,3,16,20,2005,True,False,
+P0387,N020,condo,Capital Centre,"9127 Quezon Ave, Brgy. Fairview, Quezon City",22.73,2,2,13,20,2005,True,False,
+P0388,N020,townhouse,Capital Residences,"8954 Commonwealth Ave, Brgy. Diliman, Quezon City",87.22,3,2,2,18,2007,True,False,
+P0389,N020,condo,Skyline Tower,"3497 Shaw Blvd, Brgy. Fairview, Quezon City",23.03,2,2,18,12,2013,True,False,
+P0390,N020,condo,Elite Gardens,"7809 Reliance St, Brgy. Batasan Hills, Quezon City",45.03,3,3,31,16,2009,False,False,
+P0391,N020,condo,Pacific Place,"6861 Roxas Blvd, Brgy. Loyola Heights, Quezon City",46.95,2,2,25,39,1986,False,False,
+P0392,N020,townhouse,The Hub,"6346 Valero St, Brgy. Batasan Hills, Quezon City",126.34,2,3,2,9,2016,True,False,
+P0393,N020,townhouse,Prestige Tower,"6109 Taft Ave, Brgy. Diliman, Quezon City",97.31,4,3,1,19,2006,True,False,
+P0394,N020,townhouse,Heritage Heights,"810 Paseo de Roxas, Brgy. Loyola Heights, Quezon City",112.5,3,3,4,23,2002,True,False,
+P0395,N020,condo,Two Point,"4178 Arnaiz Ave, Brgy. Batasan Hills, Quezon City",39.52,1,1,20,8,2017,False,True,
+P0396,N020,townhouse,Capital Gardens,"9891 Reliance St, Brgy. Loyola Heights, Quezon City",188.7,3,2,2,40,1985,True,True,
+P0397,N020,townhouse,Capital Park,"8159 Taft Ave, Brgy. Loyola Heights, Quezon City",94.96,3,2,3,8,2017,False,False,
+P0398,N020,condo,The Place,"2404 Quezon Ave, Brgy. Loyola Heights, Quezon City",37.47,2,2,3,9,2016,True,True,
+P0399,N020,condo,Prime Tower,"6688 Pablo Ocampo St, Brgy. Batasan Hills, Quezon City",69.11,2,2,3,13,2012,False,True,
+P0400,N020,townhouse,Skyline Place,"5584 Arnaiz Ave, Brgy. Diliman, Quezon City",92.73,3,2,4,30,1995,False,False,
+P0401,N021,condo,Crown Hub,"257 5th Ave, Brgy. San Isidro, Pasay",25.06,1,1,15,9,2016,True,True,
+P0402,N021,townhouse,Prestige Place,"8434 32nd St, Brgy. 183, Pasay",96.16,2,2,1,2,2023,True,False,
+P0403,N021,townhouse,Three Tower,"7277 Kalayaan Ave, Brgy. Malibay, Pasay",110.35,4,3,3,11,2014,False,False,
+P0404,N021,condo,The Square,"1941 Boni Ave, Brgy. Malibay, Pasay",54.67,2,2,32,40,1985,True,True,
+P0405,N021,condo,Manila Enclave,"6607 Quezon Ave, Brgy. 183, Pasay",42.78,2,2,20,40,1985,False,False,
+P0406,N021,condo,Prestige Heights,"3588 Buendia Ave, Brgy. Malibay, Pasay",49.44,0,1,24,2,2023,False,True,
+P0407,N021,condo,Metro Centre,"916 Pablo Ocampo St, Brgy. 183, Pasay",68.04,2,2,1,13,2012,False,True,
+P0408,N021,condo,Prime Place,"8336 Arnaiz Ave, Brgy. 183, Pasay",48.84,0,1,36,14,2011,False,True,
+P0409,N021,townhouse,Crown Heights,"1372 Reliance St, Brgy. San Isidro, Pasay",93.32,3,2,2,7,2018,True,True,
+P0410,N021,condo,Pacific Park,"3286 Quezon Ave, Brgy. 183, Pasay",45.78,2,2,32,12,2013,False,True,
+P0411,N021,condo,Metro Park,"2868 32nd St, Brgy. San Isidro, Pasay",28.11,1,1,28,20,2005,False,True,
+P0412,N021,townhouse,Prime Tower,"7821 ADB Ave, Brgy. Malibay, Pasay",116.13,3,2,1,6,2019,True,False,
+P0413,N021,condo,Elite Hub,"9314 Quezon Ave, Brgy. Malibay, Pasay",48.51,0,1,10,29,1996,True,True,
+P0414,N021,townhouse,Skyline Heights,"2362 Reliance St, Brgy. Don Galo, Pasay",156.52,3,3,2,35,1990,True,False,
+P0415,N021,townhouse,Skyline Tower,"5608 Pablo Ocampo St, Brgy. San Isidro, Pasay",84.42,4,2,3,26,1999,True,False,
+P0416,N021,condo,Heritage Suites,"6572 Roxas Blvd, Brgy. San Isidro, Pasay",71.14,1,1,8,32,1993,False,True,
+P0417,N021,condo,Capital Residences,"355 Boni Ave, Brgy. 183, Pasay",35.48,3,3,4,9,2016,True,True,
+P0418,N021,condo,Prestige Suites,"1520 Mindanao Ave, Brgy. 183, Pasay",112.0,1,1,10,15,2010,True,True,
+P0419,N021,condo,Skyline Park,"2004 Gil Puyat Ave, Brgy. Malibay, Pasay",37.2,2,2,13,9,2016,False,True,
+P0420,N021,townhouse,Pacific Gardens,"7334 Buendia Ave, Brgy. 183, Pasay",160.55,4,2,1,25,2000,True,False,
+P0421,N022,condo,Skyline Park,"4588 Ruby St, Brgy. 183, Pasay",47.47,2,2,11,6,2019,True,True,
+P0422,N022,condo,Crown Heights,"8195 Garnet Rd, Brgy. Malibay, Pasay",37.26,1,1,22,14,2011,True,True,
+P0423,N022,townhouse,Prestige Square,"6758 Garnet Rd, Brgy. Don Galo, Pasay",100.84,3,2,4,4,2021,False,False,
+P0424,N022,townhouse,Crown Gardens,"9873 Pablo Ocampo St, Brgy. Don Galo, Pasay",112.87,3,3,2,3,2022,True,True,
+P0425,N022,townhouse,Manila Place,"7210 Sapphire Rd, Brgy. 183, Pasay",138.87,2,2,3,40,1985,False,True,
+P0426,N022,condo,Pacific Centre,"4118 32nd St, Brgy. San Isidro, Pasay",53.82,2,2,34,24,2001,False,False,
+P0427,N022,condo,Crown Enclave,"213 ADB Ave, Brgy. San Isidro, Pasay",43.26,3,3,17,12,2013,True,False,
+P0428,N022,townhouse,Three Gardens,"3154 Mindanao Ave, Brgy. Don Galo, Pasay",98.52,3,2,1,8,2017,True,False,
+P0429,N022,condo,One Suites,"6240 Sapphire Rd, Brgy. San Isidro, Pasay",29.12,3,3,33,23,2002,False,True,
+P0430,N022,condo,Capital Tower,"9752 Ayala Ave, Brgy. Malibay, Pasay",34.73,1,1,5,7,2018,True,False,
+P0431,N022,condo,Prime Gardens,"8855 Aurora Blvd, Brgy. San Isidro, Pasay",28.25,2,2,34,14,2011,True,True,
+P0432,N022,condo,Skyline Centre,"4966 ADB Ave, Brgy. San Isidro, Pasay",29.66,3,3,13,14,2011,False,True,
+P0433,N022,townhouse,The Place,"7708 Taft Ave, Brgy. San Isidro, Pasay",146.72,2,3,2,29,1996,True,True,
+P0434,N022,townhouse,Heritage Point,"3345 32nd St, Brgy. San Isidro, Pasay",106.38,3,2,3,24,2001,True,False,
+P0435,N022,condo,Prime Park,"1115 Taft Ave, Brgy. San Isidro, Pasay",79.56,2,2,26,23,2002,False,True,
+P0436,N022,townhouse,Elite Residences,"7305 Garnet Rd, Brgy. San Isidro, Pasay",126.02,4,2,3,34,1991,False,False,
+P0437,N022,condo,Elite Heights,"2190 Taft Ave, Brgy. Don Galo, Pasay",71.35,3,3,7,33,1992,True,True,
+P0438,N022,condo,Pacific Place,"8089 McKinley Rd, Brgy. Malibay, Pasay",57.2,3,3,27,8,2017,False,True,
+P0439,N022,condo,The Gardens,"8487 Kalayaan Ave, Brgy. 183, Pasay",51.78,1,1,10,16,2009,False,True,
+P0440,N022,townhouse,Grand Suites,"8348 Paseo de Roxas, Brgy. 183, Pasay",104.25,3,2,1,3,2022,True,False,
+P0441,N023,office,Three Tower,"3012 Buendia Ave, Brgy. Highway Hills, Mandaluyong",146.5,0,2,17,20,2005,True,False,B
+P0442,N023,condo,Crown Suites,"3817 Quezon Ave, Brgy. Hagdang Bato, Mandaluyong",24.08,1,1,9,8,2017,True,True,
+P0443,N023,office,Skyline Hub,"8339 Garnet Rd, Brgy. Barangka, Mandaluyong",163.55,0,2,10,4,2021,True,False,A
+P0444,N023,office,Heritage Gardens,"512 Garnet Rd, Brgy. Hagdang Bato, Mandaluyong",269.4,0,2,15,4,2021,True,False,B
+P0445,N023,condo,Capital Hub,"53 Sapphire Rd, Brgy. Addition Hills, Mandaluyong",49.59,2,2,7,9,2016,True,True,
+P0446,N023,office,Prime Point,"3712 Buendia Ave, Brgy. Highway Hills, Mandaluyong",136.45,0,2,8,28,1997,True,False,C
+P0447,N023,condo,Manila Point,"8196 Garnet Rd, Brgy. Plainview, Mandaluyong",83.4,1,1,17,6,2019,False,True,
+P0448,N023,condo,Prime Park,"871 Reliance St, Brgy. Addition Hills, Mandaluyong",53.97,1,1,33,10,2015,True,True,
+P0449,N023,office,Two Tower,"5925 Shaw Blvd, Brgy. Plainview, Mandaluyong",141.38,0,2,35,4,2021,False,False,B
+P0450,N023,condo,Grand Square,"2249 McKinley Rd, Brgy. Plainview, Mandaluyong",44.09,1,1,13,8,2017,True,False,
+P0451,N023,office,Prestige Place,"2890 Leveriza St, Brgy. Highway Hills, Mandaluyong",254.21,0,2,1,4,2021,True,False,C
+P0452,N023,condo,Prime Square,"2778 ADB Ave, Brgy. Barangka, Mandaluyong",52.95,2,2,7,15,2010,False,True,
+P0453,N023,condo,Elite Heights,"2228 Pioneer St, Brgy. Hagdang Bato, Mandaluyong",68.06,0,1,30,24,2001,False,False,
+P0454,N023,office,Crown Tower,"9564 EDSA, Brgy. Hagdang Bato, Mandaluyong",227.62,0,1,14,19,2006,True,False,B
+P0455,N023,office,Manila Point,"6691 32nd St, Brgy. Hagdang Bato, Mandaluyong",173.75,0,1,15,12,2013,True,False,B
+P0456,N023,office,Grand Heights,"1030 Pioneer St, Brgy. Addition Hills, Mandaluyong",358.13,0,2,26,31,1994,True,False,B
+P0457,N023,office,Prestige Point,"4533 Pablo Ocampo St, Brgy. Hagdang Bato, Mandaluyong",134.46,0,2,28,35,1990,False,True,B
+P0458,N023,condo,Manila Residences,"9427 McKinley Rd, Brgy. Hagdang Bato, Mandaluyong",79.98,2,2,32,11,2014,True,True,
+P0459,N023,condo,Elite Centre,"6352 Pablo Ocampo St, Brgy. Highway Hills, Mandaluyong",75.04,2,2,4,11,2014,True,False,
+P0460,N023,office,Capital Point,"4696 Valero St, Brgy. Hagdang Bato, Mandaluyong",141.11,0,1,19,40,1985,True,False,A
+P0461,N024,condo,Pacific Heights,"3515 Aurora Blvd, Brgy. Plainview, Mandaluyong",63.35,2,2,17,2,2023,True,False,
+P0462,N024,office,Three Tower,"7092 32nd St, Brgy. Hagdang Bato, Mandaluyong",344.28,0,1,28,5,2020,True,False,B
+P0463,N024,office,Prestige Centre,"1534 McKinley Rd, Brgy. Plainview, Mandaluyong",175.34,0,3,29,20,2005,True,False,A
+P0464,N024,condo,Capital Park,"2998 Ruby St, Brgy. Barangka, Mandaluyong",55.36,1,1,24,9,2016,False,True,
+P0465,N024,condo,Capital Place,"9853 ADB Ave, Brgy. Barangka, Mandaluyong",44.36,3,3,19,2,2023,False,True,
+P0466,N024,office,Skyline Hub,"4580 Emerald Ave, Brgy. Addition Hills, Mandaluyong",234.98,0,2,29,18,2007,True,False,B
+P0467,N024,office,Prestige Park,"7232 Mindanao Ave, Brgy. Barangka, Mandaluyong",278.08,0,3,3,8,2017,True,False,B
+P0468,N024,condo,Metro Park,"9038 Roxas Blvd, Brgy. Addition Hills, Mandaluyong",41.81,1,1,22,40,1985,False,True,
+P0469,N024,condo,Skyline Hub,"7537 Ayala Ave, Brgy. Hagdang Bato, Mandaluyong",78.56,2,2,18,11,2014,True,True,
+P0470,N024,office,One Centre,"9977 McKinley Rd, Brgy. Hagdang Bato, Mandaluyong",226.25,0,2,9,2,2023,True,False,B
+P0471,N024,condo,Metro Suites,"1083 Arnaiz Ave, Brgy. Barangka, Mandaluyong",36.31,2,2,40,13,2012,True,True,
+P0472,N024,office,Heritage Hub,"3769 Aurora Blvd, Brgy. Barangka, Mandaluyong",163.27,0,2,7,20,2005,True,False,A
+P0473,N024,office,Prime Heights,"528 Valero St, Brgy. Highway Hills, Mandaluyong",249.39,0,1,22,10,2015,True,False,C
+P0474,N024,office,Manila Centre,"6665 Ayala Ave, Brgy. Addition Hills, Mandaluyong",168.53,0,2,32,13,2012,False,True,A
+P0475,N024,office,Heritage Gardens,"5055 Sapphire Rd, Brgy. Highway Hills, Mandaluyong",96.93,0,2,27,3,2022,True,False,B
+P0476,N024,condo,Elite Enclave,"6110 Emerald Ave, Brgy. Addition Hills, Mandaluyong",31.58,0,1,22,12,2013,True,False,
+P0477,N024,office,Metro Park,"1165 32nd St, Brgy. Plainview, Mandaluyong",154.52,0,2,14,11,2014,True,True,B
+P0478,N024,condo,Heritage Heights,"5118 Kalayaan Ave, Brgy. Addition Hills, Mandaluyong",26.98,3,3,30,21,2004,False,True,
+P0479,N024,condo,Pacific Place,"6785 Ayala Ave, Brgy. Barangka, Mandaluyong",43.0,1,1,1,4,2021,True,True,
+P0480,N024,office,Prime Park,"6223 Emerald Ave, Brgy. Barangka, Mandaluyong",246.0,0,2,32,13,2012,True,False,A
+P0481,N025,condo,Prestige Tower,"1034 32nd St, Brgy. Addition Hills, Mandaluyong",33.98,2,2,6,5,2020,False,True,
+P0482,N025,condo,Grand Heights,"5877 5th Ave, Brgy. Addition Hills, Mandaluyong",53.96,2,2,13,24,2001,True,True,
+P0483,N025,condo,Capital Enclave,"5159 Ayala Ave, Brgy. Highway Hills, Mandaluyong",43.43,1,1,22,23,2002,True,False,
+P0484,N025,condo,Elite Hub,"9251 Reliance St, Brgy. Plainview, Mandaluyong",73.04,2,2,8,7,2018,True,True,
+P0485,N025,office,Prime Park,"7057 Reliance St, Brgy. Plainview, Mandaluyong",262.42,0,2,34,25,2000,True,False,A
+P0486,N025,office,Metro Tower,"8155 Ruby St, Brgy. Hagdang Bato, Mandaluyong",326.0,0,2,4,36,1989,False,False,A
+P0487,N025,office,Manila Gardens,"3806 Shaw Blvd, Brgy. Barangka, Mandaluyong",243.56,0,3,12,14,2011,True,False,B
+P0488,N025,condo,Grand Residences,"2893 Reliance St, Brgy. Plainview, Mandaluyong",36.23,0,1,13,28,1997,True,True,
+P0489,N025,condo,Prime Centre,"6281 ADB Ave, Brgy. Addition Hills, Mandaluyong",27.49,2,2,30,1,2024,False,True,
+P0490,N025,condo,One Heights,"4055 Roxas Blvd, Brgy. Highway Hills, Mandaluyong",52.71,1,1,37,16,2009,False,True,
+P0491,N025,condo,Elite Enclave,"2226 EDSA, Brgy. Hagdang Bato, Mandaluyong",39.35,2,2,31,6,2019,True,False,
+P0492,N025,condo,Prestige Point,"6999 Katipunan Ave, Brgy. Barangka, Mandaluyong",49.07,1,1,1,13,2012,True,False,
+P0493,N025,condo,Crown Suites,"5282 Sapphire Rd, Brgy. Addition Hills, Mandaluyong",28.52,3,3,5,9,2016,True,False,
+P0494,N025,office,Capital Gardens,"6115 Garnet Rd, Brgy. Addition Hills, Mandaluyong",292.63,0,3,15,14,2011,True,False,B
+P0495,N025,condo,The Park,"2784 Taft Ave, Brgy. Hagdang Bato, Mandaluyong",25.74,0,1,16,36,1989,True,True,
+P0496,N025,condo,Capital Square,"6062 Arnaiz Ave, Brgy. Plainview, Mandaluyong",32.37,2,2,6,23,2002,True,True,
+P0497,N025,office,Pacific Hub,"9998 Sapphire Rd, Brgy. Addition Hills, Mandaluyong",125.87,0,2,11,15,2010,True,False,A
+P0498,N025,office,One Point,"6349 Reliance St, Brgy. Highway Hills, Mandaluyong",131.9,0,2,2,12,2013,True,False,B
+P0499,N025,condo,Metro Enclave,"4629 EDSA, Brgy. Highway Hills, Mandaluyong",42.46,2,2,35,20,2005,True,True,
+P0500,N025,condo,Manila Centre,"3529 Reliance St, Brgy. Barangka, Mandaluyong",74.24,1,1,17,1,2024,False,True,
